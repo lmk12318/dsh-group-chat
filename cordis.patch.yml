@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-group-chat
+      name: '@lmk/dsh-group-chat'
+      config: {}

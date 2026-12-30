@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Group chat",
+    "description": "Choose Group chat from New session to bring existing sessions in one workspace into an ordinary conversation item, with coordinator dispatch or free-speech mode and per-member agent presets.",
+    "detail": "docs/DETAIL.md"
+  }
+}
